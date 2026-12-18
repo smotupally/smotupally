@@ -10,9 +10,10 @@ I write **[PipelineClear](https://pipelineclear.com)** — field notes on CI/CD 
 
 Latest work:
 
-- [Harness FirstGen to NextGen: Migrating the Platform Without Losing the Security Gates](https://pipelineclear.com/blog/harness-firstgen-nextgen-migration.html)
-- [MCP Servers for DevOps: Giving AI Agents Safe Access to Your Toolchain](https://pipelineclear.com/blog/mcp-servers-devops.html)
-- [Building org-wide, self-service security pipelines with reusable Harness templates](https://pipelineclear.com/blog/cicd-security-templates.html)
+- [Argo CD, Honestly Assessed: What GitOps Gets Right, and Where the Pipeline Still Wins](https://pipelineclear.com/blog/argo-cd-honestly-assessed.html)
+- [Database Deployments Through Harness: DDL, DML, and the Gates Between Dev and Prod](https://pipelineclear.com/blog/database-deployments-harness.html)
+- [Image Signing and Provenance: Verifying What an Image Is — and Where It Came From](https://pipelineclear.com/blog/image-signing-provenance.html)
+- [Harness AI in the Pipeline: AIDA, AI Verify, and the Gates That Still Decide](https://pipelineclear.com/blog/harness-ai-aida-ai-verify.html)
 
 ## Focus areas
 
